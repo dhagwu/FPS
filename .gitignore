@@ -1,0 +1,42 @@
+# ========== Unity generated ==========
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# ========== Auto-generated solution / project files ==========
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== IDE ==========
+.vs/
+.vscode/
+.idea/
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== Unity / build / crash ==========
+sysinfo.txt
+*.stacktrace
+
+# ========== Optional local helper files ==========
+file_structure.txt
+export_tree.bat
